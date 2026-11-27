@@ -1,0 +1,25 @@
+# Build directories and compiled artifacts
+build/
+cmake_gcc/build/
+*.out
+*.hex
+*.bin
+*.s37
+*.map
+*.obj
+*.o
+*.d
+*.elf
+*.axf
+
+# Simplicity Studio local metadata & cache
+.projectlinkstore
+.settings/
+.cproject
+.project
+
+# OS / Editor temporary files
+.DS_Store
+Thumbs.db
+*~
+*.swp
